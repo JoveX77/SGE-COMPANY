@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="media/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="media/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="media/images/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <!-- SEO -->
+  <title>SGE Company</title>
+  <meta name="description" content="Place an order for printing, graphics design, branding, photography, or video editing with SGE Company. Fast and easy WhatsApp ordering." />
+  <link rel="canonical" href="https://sgecompany.com/order.html" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__logo" aria-label="SGE Company home">
+          <img src="media/images/sge logo .jpg" alt="SGE Company logo" />
+          <span class="nav__logo-text">SGE <span>Company</span></span>
+        </a>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Services</a></li>
+          <li><a href="portfolio.html" class="nav__link">Portfolio</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+          <li class="nav__cta">
+            <a href="order.html" class="btn btn--primary is-active">Order Now</a>
+          </li>
+        </ul>
+
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Place an Order</h1>
+        <p>Fill out the form below to request our services. It only takes a minute.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Place an Order</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__eyebrow">How It Works</span>
+          <h2>Simple Ordering Process</h2>
+          <p>We make it easy to get your project started. Follow these steps.</p>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <h3>Select Service</h3>
+            <p>Choose the service you need from the dropdown list.</p>
+          </div>
+          <div class="step">
+            <h3>Fill the Form</h3>
+            <p>Provide your details and tell us about your project.</p>
+          </div>
+          <div class="step">
+            <h3>Submit</h3>
+            <p>Click the submit button to generate your order message.</p>
+          </div>
+          <div class="step">
+            <h3>Send on WhatsApp</h3>
+            <p>WhatsApp opens automatically. Just hit send to reach us!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ORDER FORM ================= -->
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 800px; margin: 0 auto;">
+          
+          <!-- Success Message (hidden by default) -->
+          <div class="form-success" id="orderSuccess">
+            <i class="fas fa-check-circle" style="font-size: 1.5rem;"></i>
+            <div>
+              <strong>Order Prepared!</strong><br>
+              WhatsApp has been opened in a new tab. Please click "Send" in WhatsApp to complete your order.
+            </div>
+          </div>
+
+          <!-- The Form -->
+          <div class="form-card">
+            <form id="orderForm">
+              <div class="form-grid">
+
+                <!-- Name -->
+                <div class="form-group">
+                  <label for="name">Full Name <span class="req">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="e.g. John Doe" required />
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+                  <label for="phone">Phone Number <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="e.g. 08012345678" required />
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Service -->
+                <div class="form-group form-group--full">
+                  <label for="service">Service Required <span class="req">*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Select a service...</option>
+                    <option value="Graphics Design">Graphics Design</option>
+                    <option value="Printing Services">Printing Services</option>
+                    <option value="Media Production">Media Production</option>
+                    <option value="Photography">Photography</option>
+                    <option value="Video Editing">Video Editing</option>
+                    <option value="Branding">Branding</option>
+                    <option value="Other">Other (Please specify in description)</option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group form-group--full">
+                  <label for="description">Project Description <span class="req">*</span></label>
+                  <textarea id="description" name="description" placeholder="Please describe what you need. For example: 'I need 500 business cards with my logo printed on both sides.'" required></textarea>
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Quantity -->
+                <div class="form-group">
+                  <label for="quantity">Quantity (where applicable)</label>
+                  <input type="text" id="quantity" name="quantity" placeholder="e.g. 500" />
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Size -->
+                <div class="form-group">
+                  <label for="size">Preferred Size</label>
+                  <input type="text" id="size" name="size" placeholder="e.g. A5, 3x5 feet, Standard" />
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Additional Notes -->
+                <div class="form-group form-group--full">
+                  <label for="notes">Additional Instructions</label>
+                  <textarea id="notes" name="notes" placeholder="Any other details we should know? (e.g. deadline, color preferences)" style="min-height: 80px;"></textarea>
+                  <span class="form-error"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-group form-group--full" style="margin-top: 1rem;">
+                  <button type="submit" class="btn btn--whatsapp btn--block" style="font-size: 1.1rem; padding: 1rem;">
+                    <i class="fab fa-whatsapp"></i> Submit Order via WhatsApp
+                  </button>
+                  <p style="text-align: center; font-size: 0.85rem; color: var(--mid-gray); margin-top: 1rem;">
+                    <i class="fas fa-lock"></i> Your details are safe. Clicking the button opens WhatsApp with your order message ready to send.
+                  </p>
+                </div>
+
+              </div>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Prefer to Talk First?</h2>
+        <p>If you have questions before placing an order, we are just a phone call or WhatsApp message away.</p>
+        <div class="btn-group">
+          <a href="https://wa.me/2349115327889?text=Hello%20SGE%20Company%2C%20I%20have%20a%20question%20about%20an%20order."
+             class="btn btn--whatsapp" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+          <a href="tel:+2349115327889" class="btn btn--outline">
+            <i class="fas fa-phone"></i> Call Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="nav__logo" aria-label="SGE Company home">
+            <img src="media/images/png sge logo.png" alt="SGE Company logo" />
+            <span class="nav__logo-text">SGE <span>Company</span></span>
+          </a>
+          <p>
+            We Bring Your Ideas To Life. Professional Printing, Graphics Design,
+            Branding, Photography and Media Production in Benin City, Edo State.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="order.html">Place an Order</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#graphics">Graphics Design</a></li>
+            <li><a href="services.html#printing">Printing Services</a></li>
+            <li><a href="services.html#media">Media Production</a></li>
+            <li><a href="services.html#photography">Photography</a></li>
+            <li><a href="services.html#video">Video Editing</a></li>
+            <li><a href="services.html#branding">Branding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <span><i class="fas fa-location-dot"></i></span>
+              <span>348, Upper Sakponba Rd, Inside Oka Market, Benin City, Edo State, Nigeria.</span>
+            </li>
+            <li>
+              <span><i class="fas fa-phone"></i></span>
+              <a href="tel:+2349115327889">+234 911 532 7889</a>
+            </li>
+            <li>
+              <span><i class="fab fa-whatsapp"></i></span>
+              <a href="https://wa.me/2349115327889" target="_blank" rel="noopener">+234 911 532 7889</a>
+            </li>
+            <li>
+              <span><i class="fas fa-envelope"></i></span>
+              <a href="mailto:sgecompany@gmail.com">sgecompany@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> SGE Company. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2349115327889?text=Hello%20SGE%20Company%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with SGE Company on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Update path if your JS folder is capitalized -->
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

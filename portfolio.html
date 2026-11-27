@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="media/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="media/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="media/images/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- SEO -->
+  <title>SGE Company</title>
+  <meta name="description" content="View the portfolio of SGE Company. Explore our completed projects in graphics design, printing, branding, photography, and media production in Benin City." />
+  <link rel="canonical" href="https://sgecompany.com/portfolio.html" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__logo" aria-label="SGE Company home">
+          <img src="media/images/png sge logo.png" alt="SGE Company logo" />
+          <span class="nav__logo-text">SGE <span>Company</span></span>
+        </a>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" celass="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Services</a></li>
+          <li><a href="portfolio.html" class="nav__link is-active">Portfolio</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+          <li class="nav__cta">
+            <a href="order.html" class="btn btn--primary">Order Now</a>
+          </li>
+        </ul>
+
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Portfolio</h1>
+        <p>A showcase of our creative work, printing projects, and media production for clients.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Portfolio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO SECTION ================= -->
+    <section class="section">
+      <div class="container">
+        
+        <!-- Filter Buttons -->
+        <div class="filter-bar">
+          <button class="filter-btn is-active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="graphics">Graphics Design</button>
+          <button class="filter-btn" data-filter="printing">Printing</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="photography">Photography</button>
+          <button class="filter-btn" data-filter="media">Media & Video</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          
+          <!-- Item 1 -->
+          <div class="portfolio-item" data-category="branding">
+            <img src="media/images/logo and brand identity.JPG" alt="Logo and brand identity project" />
+            <div class="portfolio-item__overlay">
+              <span>Branding</span>
+              <h3>Logo & Brand Identity</h3>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="portfolio-item" data-category="printing">
+            <img src="media/images/di priting.png" alt="Digital printing project" />
+            <div class="portfolio-item__overlay">
+              <span>Printing</span>
+              <h3>Digital Printing</h3>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="portfolio-item" data-category="graphics">
+            <img src="media/images/ev wflyer 2.JPG" alt="Event flyer design project" />
+            <div class="portfolio-item__overlay">
+              <span>Graphics Design</span>
+              <h3>Event Flyer</h3>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="portfolio-item" data-category="photography">
+            <img src="media/images/product photoshoot.JPG" alt="Product photography project" />
+            <div class="portfolio-item__overlay">
+              <span>Photography</span>
+              <h3>Product Shoot</h3>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="portfolio-item" data-category="media">
+            <img src="media/images/p vid 2.JPG" alt="Promotional video editing project" />
+            <div class="portfolio-item__overlay">
+              <span>Media Production</span>
+              <h3>Promo Video</h3>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="portfolio-item" data-category="printing">
+            <img src="media/images/printing job by sge.jpg" alt="Large format banner printing project" />
+            <div class="portfolio-item__overlay">
+              <span>Printing</span>
+              <h3>Large Format Banner</h3>
+            </div>
+          </div>
+
+          <!-- Item 7 (Extra sample) -->
+          <div class="portfolio-item" data-category="graphics">
+            <img src="media/images/portfolio-7.jpg" alt="Corporate brochure design" />
+            <div class="portfolio-item__overlay">
+              <span>Graphics Design</span>
+              <h3>Corporate Brochure</h3>
+            </div>
+          </div>
+
+          <!-- Item 8 (Extra sample) -->
+          <div class="portfolio-item" data-category="photography">
+            <img src="media/images/portfolio-8.jpg" alt="Event photography coverage" />
+            <div class="portfolio-item__overlay">
+              <span>Photography</span>
+              <h3>Event Coverage</h3>
+            </div>
+          </div>
+
+          <!-- Item 9 (Extra sample) -->
+          <div class="portfolio-item" data-category="branding">
+            <img src="media/images/portfolio-9.jpg" alt="Packaging design project" />
+            <div class="portfolio-item__overlay">
+              <span>Branding</span>
+              <h3>Product Packaging</h3>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Like What You See?</h2>
+        <p>Let's create something amazing for your brand. Start your project with us today.</p>
+        <div class="btn-group">
+          <a href="order.html" class="btn btn--yellow">Place an Order</a>
+          <a href="contact.html" class="btn btn--outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= LIGHTBOX (Hidden by default) ================= -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" aria-label="Close image">&times;</button>
+    <img src="" alt="Full size preview" class="lightbox__img" />
+    <div class="lightbox__caption"></div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="nav__logo" aria-label="SGE Company home">
+            <img src="media/images/png sge logo.png" alt="SGE Company logo" />
+            <span class="nav__logo-text">SGE <span>Company</span></span>
+          </a>
+          <p>
+            We Bring Your Ideas To Life. Professional Printing, Graphics Design,
+            Branding, Photography and Media Production in Benin City, Edo State.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="order.html">Place an Order</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#graphics">Graphics Design</a></li>
+            <li><a href="services.html#printing">Printing Services</a></li>
+            <li><a href="services.html#media">Media Production</a></li>
+            <li><a href="services.html#photography">Photography</a></li>
+            <li><a href="services.html#video">Video Editing</a></li>
+            <li><a href="services.html#branding">Branding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <span><i class="fas fa-location-dot"></i></span>
+              <span>348, Upper Sakponba Rd, Inside Oka Market, Benin City, Edo State, Nigeria.</span>
+            </li>
+            <li>
+              <span><i class="fas fa-phone"></i></span>
+              <a href="tel:+2349115327889">+234 911 532 7889</a>
+            </li>
+            <li>
+              <span><i class="fab fa-whatsapp"></i></span>
+              <a href="https://wa.me/2349115327889" target="_blank" rel="noopener">+234 911 532 7889</a>
+            </li>
+            <li>
+              <span><i class="fas fa-envelope"></i></span>
+              <a href="mailto:sgecompany@gmail.com">sgecompany@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> SGE Company. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2349115327889?text=Hello%20SGE%20Company%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with SGE Company on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Update path if your JS folder is capitalized -->
+  <script src="JS/script.js" defer></script>
+</body>
+</html>
